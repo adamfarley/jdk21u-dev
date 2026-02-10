@@ -21,6 +21,10 @@
  * questions.
  */
 
+/*
+ * @enablePreview
+ */
+
 import java.lang.foreign.AddressLayout;
 import java.lang.foreign.Arena;
 import java.lang.foreign.FunctionDescriptor;
